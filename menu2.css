@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color: antiquewhite;
+    font-family: "Roboto", sans-serif;
+}
+
+/* navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background-color: chocolate;
+    height: 40px;
+    align-items: center;
+}
+
+/* logo */
+.logo {
+    color: white;
+    margin-left: 20px;
+    text-transform: capitalize;
+
+}
+
+/* menu */
+
+.menu {
+    display: flex;
+    gap: 20px;
+    margin-right: 20px;
+    list-style: none;
+}
+
+.menu li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* chek & label */
+#check {
+    display: none;
+
+}
+
+.toggle {
+    display: none;
+}
+
+@media (max-width: 720px) {
+    .toggle {
+        display: block;
+        font-size: 25px;
+        color: white;
+        cursor: pointer;
+        margin-right: 20px;
+    }
+
+    .menu {
+        position: fixed;
+        top: 40px;
+        width: 100%;
+        background-color: chocolate;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: 0;
+        overflow: hidden;
+        transition: all .5s ease;
+
+    }
+
+    #check:checked~ul {
+        height: 150px;
+    }
+}
